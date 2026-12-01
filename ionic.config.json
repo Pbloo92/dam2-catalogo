@@ -1,0 +1,7 @@
+{
+  "name": "dam2-catalogo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
