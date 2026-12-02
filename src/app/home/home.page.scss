@@ -107,3 +107,12 @@ ion-card {
     }
   }
 }
+
+:host-context(body.dark) {
+  .hero h1,
+  .hero p,
+  ion-card-title,
+  ion-card-content {
+    color: #edf2ee !important;
+  }
+}

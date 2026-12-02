@@ -1,10 +1,21 @@
-
 <ion-header>
   <ion-toolbar>
     <ion-title>Sobre nosotros</ion-title>
-    <ion-button slot="end" fill="clear" routerLink="/home">
-      Inicio
-    </ion-button>
+
+    <ion-buttons slot="end">
+      <ion-button fill="clear" routerLink="/home">
+        Inicio
+      </ion-button>
+
+      <ion-button
+        fill="solid"
+        size="small"
+        class="theme-button"
+        (click)="themeService.toggleTheme()">
+        {{ themeService.isDarkMode ? 'Modo claro' : 'Modo oscuro' }}
+      </ion-button>
+    </ion-buttons>
+
   </ion-toolbar>
 </ion-header>
 
@@ -40,10 +51,7 @@
       de DAM2. Los datos se obtienen de DummyJSON.
 
       <p>
-        <a
-          href="https://github.com/Pbloo92"
-          target="_blank"
-          rel="noopener noreferrer">
+        <a href="https://github.com/Pbloo92" target="_blank" rel="noopener noreferrer">
           Mi perfil de GitHub
         </a>
       </p>

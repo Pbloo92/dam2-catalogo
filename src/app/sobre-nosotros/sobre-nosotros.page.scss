@@ -42,3 +42,25 @@ ion-card {
     font-weight: 600;
   }
 }
+
+
+:host-context(body.dark) {
+  h1,
+  h2,
+  h3,
+  p,
+  span,
+  strong,
+  ion-card-title,
+  ion-card-content {
+    color: #edf2ee !important;
+  }
+
+  ion-card {
+    background: #2b362f;
+  }
+
+  .about-intro {
+    background: #35443a;
+  }
+}

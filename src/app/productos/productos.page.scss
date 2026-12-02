@@ -13,3 +13,28 @@
   --color: #ffffff;
   --border-color: #789486;
 }
+
+
+:host-context(body.dark) {
+  h1,
+  h2,
+  h3,
+  p,
+  span,
+  strong,
+  .product-info,
+  .description,
+  .category,
+  .pagination {
+    color: #edf2ee !important;
+  }
+
+  .product-card {
+    background: #2b362f;
+    color: #edf2ee;
+  }
+
+  .stock-value {
+    background: #35443a;
+  }
+}

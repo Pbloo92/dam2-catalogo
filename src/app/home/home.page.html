@@ -1,10 +1,19 @@
-
 <ion-header>
   <ion-toolbar color="primary">
     <ion-title>DAM2 Catálogo</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button
+        fill="solid"
+        size="small"
+        class="theme-button"
+        (click)="themeService.toggleTheme()">
+        {{ themeService.isDarkMode ? 'Modo claro' : 'Modo oscuro' }}
+      </ion-button>
+    </ion-buttons>
+
   </ion-toolbar>
 </ion-header>
-
 <ion-content class="ion-padding">
 
   <div class="hero">

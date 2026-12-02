@@ -1,19 +1,19 @@
 
-import { Component } from '@angular/core';
-
+import { Component, inject } from '@angular/core';
 import {
   IonHeader,
   IonToolbar,
   IonTitle,
   IonContent,
   IonButton,
+  IonButtons,
   IonCard,
   IonCardHeader,
   IonCardTitle,
   IonCardContent
 } from '@ionic/angular';
-
 import { RouterLink } from '@angular/router';
+import { ThemeService } from '../services/theme.service';
 
 @Component({
   selector: 'app-sobre-nosotros',
@@ -25,6 +25,7 @@ import { RouterLink } from '@angular/router';
     IonTitle,
     IonContent,
     IonButton,
+    IonButtons,
     IonCard,
     IonCardHeader,
     IonCardTitle,
@@ -32,4 +33,6 @@ import { RouterLink } from '@angular/router';
     RouterLink
   ],
 })
-export class SobreNosotrosPage {}
+export class SobreNosotrosPage {
+  themeService = inject(ThemeService);
+}

@@ -1,13 +1,13 @@
 
 import { Component, OnInit, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-
 import {
   IonHeader,
   IonToolbar,
   IonTitle,
   IonContent,
   IonButton,
+  IonButtons,
   IonCard,
   IonCardHeader,
   IonCardTitle,
@@ -18,10 +18,10 @@ import {
   IonRow,
   IonCol
 } from '@ionic/angular';
-
 import { RouterLink } from '@angular/router';
 import { ProductService } from '../services/product.service';
 import { Product } from '../models/product.model';
+import { ThemeService } from '../services/theme.service';
 
 @Component({
   selector: 'app-productos',
@@ -35,6 +35,7 @@ import { Product } from '../models/product.model';
     IonTitle,
     IonContent,
     IonButton,
+    IonButtons,
     IonCard,
     IonCardHeader,
     IonCardTitle,
@@ -48,6 +49,7 @@ import { Product } from '../models/product.model';
 })
 export class ProductosPage implements OnInit {
   private productService = inject(ProductService);
+  themeService = inject(ThemeService);
 
   products: Product[] = [];
   loading = false;

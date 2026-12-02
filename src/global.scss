@@ -86,3 +86,104 @@ ion-button {
   text-transform: none;
   letter-spacing: 0;
 }
+
+/* CORRECCIONES DE CONTRASTE PARA MODO OSCURO */
+
+body.dark {
+  color: #edf2ee;
+}
+
+body.dark ion-content {
+  --background: #202923;
+  --color: #edf2ee;
+}
+
+body.dark ion-toolbar {
+  --background: #29352e;
+  --color: #edf2ee;
+}
+
+body.dark ion-title {
+  color: #edf2ee !important;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark p,
+body.dark span,
+body.dark strong,
+body.dark ion-label,
+body.dark ion-card-title,
+body.dark ion-card-content {
+  color: #edf2ee;
+}
+
+body.dark ion-card {
+  --background: #2b362f;
+  --color: #edf2ee;
+}
+
+body.dark .hero,
+body.dark .about-intro,
+body.dark .stock-value {
+  background: #35443a;
+}
+
+body.dark .hero *,
+body.dark .about-intro *,
+body.dark .stock-value * {
+  color: #edf2ee !important;
+}
+
+body.dark .product-card *,
+body.dark .pagination * {
+  color: #edf2ee;
+}
+
+body.dark ion-button {
+  --color: #ffffff;
+}
+/* BOTONES DE LA BARRA SUPERIOR */
+
+ion-toolbar ion-buttons[slot="end"] {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 12px;
+}
+
+ion-toolbar ion-buttons[slot="end"] ion-button {
+  margin: 0;
+}
+
+/* Botón de cambio de tema */
+ion-toolbar ion-button.theme-button {
+  --background: #789486;
+  --background-hover: #667f72;
+  --color: #ffffff;
+  --border-radius: 10px;
+  --box-shadow: none;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Botón de inicio */
+ion-toolbar ion-button[routerLink="/home"] {
+  --color: #789486;
+  font-weight: 600;
+  text-transform: none;
+}
+
+/* Botones en modo oscuro */
+body.dark ion-toolbar ion-button[routerLink="/home"] {
+  --color: #edf2ee;
+}
+
+body.dark ion-toolbar ion-button.theme-button {
+  --background: #789486;
+  --color: #ffffff;
+}
