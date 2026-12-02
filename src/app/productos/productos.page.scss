@@ -1,115 +1,15 @@
-
-:host {
-  --color-text: #303b36;
-  --color-muted: #78827c;
-  --color-accent: #789486;
-}
-
-ion-content {
-  --background: #f7f8f5;
-  --color: var(--color-text);
-}
-
-ion-toolbar {
-  --background: #ffffff;
-  --color: var(--color-text);
-}
-
-.intro {
-  padding: 25px 5px;
-
-  h1 {
-    font-size: 28px;
-    font-weight: 700;
-    color: var(--color-text);
-  }
-
-  p {
-    color: var(--color-muted);
-  }
-}
-
-.product-card {
-  height: calc(100% - 20px);
-  margin: 10px 0;
-  background: #ffffff;
-  border: 1px solid #e9ede9;
-  border-radius: 16px;
-  box-shadow: 0 3px 12px rgba(40, 55, 45, 0.04);
-  overflow: hidden;
-
-  ion-img {
-    height: 190px;
-    object-fit: contain;
-    padding: 15px;
-    background: #ffffff;
-  }
-
-  ion-card-title {
-    font-size: 17px;
-    font-weight: 650;
-    color: var(--color-text);
-  }
-
-  ion-card-content {
-    color: var(--color-muted);
-    font-size: 13px;
-  }
-}
-
-.category {
-  color: var(--color-accent);
-  font-size: 12px;
-  text-transform: capitalize;
-  font-weight: 600;
-}
-
-.description {
-  line-height: 1.5;
-  min-height: 58px;
-}
-
-.product-info {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  margin: 15px 0;
-}
-
-.price {
-  color: var(--color-text);
-  font-size: 21px;
+.intro h1 {
+  color: #303b36;
+  font-size: 28px;
   font-weight: 700;
 }
 
-.discount {
-  color: var(--color-accent);
-  font-weight: 600;
+.product-card ion-card-title {
+  color: #303b36;
 }
 
-.loading,
-.error {
-  text-align: center;
-  padding: 40px 15px;
-  color: var(--color-muted);
-}
-
-.pagination {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding: 25px 0;
-
-  span {
-    color: var(--color-text);
-    font-size: 14px;
-  }
-
-  ion-button {
-    --color: var(--color-accent);
-    --border-color: var(--color-accent);
-    text-transform: none;
-  }
+.pagination ion-button {
+  --background: #789486;
+  --color: #ffffff;
+  --border-color: #789486;
 }

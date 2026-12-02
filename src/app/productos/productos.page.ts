@@ -97,4 +97,9 @@ export class ProductosPage implements OnInit {
       this.loadProducts();
     }
   }
+
+  getStockValue(product: Product): number {
+    return product.stock * product.price *
+      (1 - product.discountPercentage / 100);
+  }
 }

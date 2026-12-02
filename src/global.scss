@@ -35,3 +35,54 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+
+
+
+html,
+body,
+ion-app {
+  background: #f7f8f5;
+  color: #303b36;
+}
+
+ion-content {
+  --background: #f7f8f5;
+  --color: #303b36;
+}
+
+ion-toolbar {
+  --background: #ffffff;
+  --color: #303b36;
+  --border-color: #e9ede9;
+}
+
+ion-title {
+  color: #303b36 !important;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+h1,
+h2,
+h3,
+ion-card-title {
+  color: #303b36;
+}
+
+ion-card {
+  --background: #ffffff;
+  --color: #303b36;
+}
+
+ion-button {
+  --background: #789486;
+  --background-hover: #667f72;
+  --color: #ffffff;
+  --border-radius: 10px;
+  --box-shadow: none;
+
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}

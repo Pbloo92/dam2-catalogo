@@ -1,3 +1,4 @@
+
 import type { Routes } from '@angular/router';
 
 export const routes: Routes = [
@@ -10,6 +11,10 @@ export const routes: Routes = [
     loadComponent: () => import('./productos/productos.page').then((m) => m.ProductosPage),
   },
   {
+    path: 'sobre-nosotros',
+    loadComponent: () => import('./sobre-nosotros/sobre-nosotros.page').then((m) => m.SobreNosotrosPage),
+  },
+  {
     path: '',
     redirectTo: 'home',
     pathMatch: 'full',
@@ -17,9 +22,5 @@ export const routes: Routes = [
   {
     path: '**',
     redirectTo: 'home',
-  },
-  {
-    path: 'productos',
-    loadComponent: () => import('./productos/productos.page').then((m) => m.ProductosPage),
   },
 ];

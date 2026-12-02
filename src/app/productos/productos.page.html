@@ -27,11 +27,18 @@
 
   <ion-grid *ngIf="!loading && !error">
     <ion-row>
-      <ion-col size="12" size-md="6" size-lg="4" size-xl="3"
+      <ion-col
+        size="12"
+        size-md="6"
+        size-lg="4"
+        size-xl="3"
         *ngFor="let product of products">
 
         <ion-card class="product-card">
-          <ion-img [src]="product.thumbnail" [alt]="product.title"></ion-img>
+          <ion-img
+            [src]="product.thumbnail"
+            [alt]="product.title">
+          </ion-img>
 
           <ion-card-header>
             <p class="category">{{ product.category }}</p>
@@ -45,6 +52,8 @@
               <span>Marca: {{ product.brand || 'No disponible' }}</span>
               <span>Valoración: ⭐ {{ product.rating }}</span>
               <span>Stock: {{ product.stock }} unidades</span>
+              <span>Ancho: {{ product.dimensions.width }} cm</span>
+              <span>Alto: {{ product.dimensions.height }} cm</span>
             </div>
 
             <div class="price">
@@ -54,6 +63,13 @@
             <p class="discount">
               Descuento: {{ product.discountPercentage }} %
             </p>
+
+            <div class="stock-value">
+              Valor del stock con descuento:
+              <strong>
+                {{ getStockValue(product) | currency:'EUR':'symbol':'1.2-2' }}
+              </strong>
+            </div>
           </ion-card-content>
         </ion-card>
 

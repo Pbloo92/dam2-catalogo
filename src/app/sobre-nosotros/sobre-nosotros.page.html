@@ -1,0 +1,57 @@
+
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Sobre nosotros</ion-title>
+    <ion-button slot="end" fill="clear" routerLink="/home">
+      Inicio
+    </ion-button>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="about-intro">
+    <h1>Sobre el proyecto</h1>
+    <p>
+      DAM2 Catálogo es una aplicación desarrollada con Ionic y Angular
+      Standalone para consultar productos mediante una API REST.
+    </p>
+  </div>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>¿Qué ofrece la aplicación?</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      Permite consultar productos, sus imágenes, precios, categorías,
+      marcas, valoraciones, dimensiones y disponibilidad en stock.
+      También calcula el valor del inventario aplicando los descuentos.
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Desarrollo</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      Proyecto realizado como actividad de Desarrollo de Interfaces
+      de DAM2. Los datos se obtienen de DummyJSON.
+
+      <p>
+        <a
+          href="https://github.com/Pbloo92"
+          target="_blank"
+          rel="noopener noreferrer">
+          Mi perfil de GitHub
+        </a>
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" routerLink="/productos">
+    Ver catálogo
+  </ion-button>
+
+</ion-content>

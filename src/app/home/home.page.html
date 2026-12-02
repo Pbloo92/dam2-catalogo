@@ -1,21 +1,42 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title> Blank </ion-title>
+
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>DAM2 Catálogo</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
+  <div class="hero">
+    <h1>Bienvenido a DAM2 Catálogo</h1>
     <p>
-      Start with Ionic
-      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a>
+      Explora nuestro catálogo de productos y descubre
+      toda la información de cada artículo.
     </p>
   </div>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>🛍️ Productos</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      Consulta nuestro catálogo, precios, dimensiones y stock.
+      <ion-button expand="block" routerLink="/productos">
+        Ver productos
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>ℹ️ Sobre nosotros</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      Conoce el proyecto y quién está detrás de su desarrollo.
+      <ion-button expand="block" routerLink="/sobre-nosotros">
+        Conocer más
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
 </ion-content>

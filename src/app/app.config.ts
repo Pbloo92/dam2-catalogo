@@ -1,5 +1,7 @@
 
 import { ApplicationConfig } from '@angular/core';
+import { provideHttpClient } from '@angular/common/http';
+
 import {
   RouteReuseStrategy,
   provideRouter,
@@ -7,6 +9,7 @@ import {
   withPreloading,
   PreloadAllModules,
 } from '@angular/router';
+
 import { IonicRouteStrategy, provideIonicAngular } from '@ionic/angular';
 
 import { routes } from './app.routes';
@@ -20,6 +23,6 @@ export const appConfig: ApplicationConfig = {
       withPreloading(PreloadAllModules),
       withComponentInputBinding()
     ),
+    provideHttpClient()
   ],
 };
-

@@ -1,0 +1,44 @@
+
+.about-intro {
+  padding: 35px 20px;
+  background: #e9efea;
+  border-radius: 18px;
+  margin: 18px 0 30px;
+
+  h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #303b36;
+  }
+
+  p {
+    color: #52635a;
+    line-height: 1.7;
+  }
+}
+
+ion-card {
+  --background: #ffffff;
+  --color: #303b36;
+
+  margin: 18px 0;
+  border: 1px solid #e9ede9;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(40, 55, 45, 0.04);
+
+  ion-card-title {
+    font-size: 19px;
+    font-weight: 650;
+    color: #303b36;
+  }
+
+  ion-card-content {
+    color: #52635a;
+    line-height: 1.7;
+  }
+
+  a {
+    color: #526f5f;
+    font-weight: 600;
+  }
+}

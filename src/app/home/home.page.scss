@@ -1,27 +1,109 @@
-#container {
-  text-align: center;
 
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+:host {
+  --color-text: #303b36;
+  --color-muted: #78827c;
+  --color-accent: #789486;
+  --color-background: #f7f8f5;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+ion-content {
+  --background: var(--color-background);
+  --color: var(--color-text);
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+ion-toolbar {
+  --background: #ffffff;
+  --color: var(--color-text);
+  --border-color: #e9ede9;
 }
 
-#container a {
-  text-decoration: none;
+ion-title {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: 0.3px;
+}
+
+.hero {
+  padding: 55px 20px 45px;
+  text-align: left;
+  background: #e9efea;
+  border-radius: 18px;
+  margin: 18px 0 30px;
+
+  h1 {
+    max-width: 320px;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #303b36;
+    margin-bottom: 16px;
+  }
+
+  p {
+    max-width: 320px;
+    color: #68766e;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+ion-card {
+  --background: #ffffff;
+  --color: var(--color-text);
+
+  margin: 18px 0;
+  border: 1px solid #e9ede9;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(40, 55, 45, 0.04);
+
+  ion-card-header {
+    padding-bottom: 8px;
+  }
+
+  ion-card-title {
+    font-size: 20px;
+    font-weight: 650;
+    color: #303b36;
+  }
+
+  ion-card-content {
+    color: #78827c;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  ion-button {
+    --background: #789486;
+    --background-hover: #667f72;
+    --color: #ffffff;
+    --border-radius: 10px;
+    --box-shadow: none;
+
+    margin-top: 15px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  ion-content {
+    --padding-start: 10%;
+    --padding-end: 10%;
+  }
+
+  .hero {
+    padding: 65px 45px;
+  }
+
+  ion-card {
+    display: inline-block;
+    width: calc(50% - 12px);
+    vertical-align: top;
+
+    &:nth-of-type(odd) {
+      margin-right: 20px;
+    }
+  }
 }
