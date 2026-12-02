@@ -1,0 +1,82 @@
+
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Catálogo de productos</ion-title>
+    <ion-button slot="end" fill="clear" routerLink="/home">
+      Inicio
+    </ion-button>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro">
+    <h1>Nuestros productos</h1>
+    <p>Descubre los artículos disponibles en nuestro catálogo.</p>
+  </div>
+
+  <div class="loading" *ngIf="loading">
+    <ion-spinner name="crescent"></ion-spinner>
+    <p>Cargando productos...</p>
+  </div>
+
+  <div class="error" *ngIf="error">
+    <p>{{ error }}</p>
+    <ion-button (click)="loadProducts()">Reintentar</ion-button>
+  </div>
+
+  <ion-grid *ngIf="!loading && !error">
+    <ion-row>
+      <ion-col size="12" size-md="6" size-lg="4" size-xl="3"
+        *ngFor="let product of products">
+
+        <ion-card class="product-card">
+          <ion-img [src]="product.thumbnail" [alt]="product.title"></ion-img>
+
+          <ion-card-header>
+            <p class="category">{{ product.category }}</p>
+            <ion-card-title>{{ product.title }}</ion-card-title>
+          </ion-card-header>
+
+          <ion-card-content>
+            <p class="description">{{ product.description }}</p>
+
+            <div class="product-info">
+              <span>Marca: {{ product.brand || 'No disponible' }}</span>
+              <span>Valoración: ⭐ {{ product.rating }}</span>
+              <span>Stock: {{ product.stock }} unidades</span>
+            </div>
+
+            <div class="price">
+              {{ product.price | currency:'EUR':'symbol':'1.2-2' }}
+            </div>
+
+            <p class="discount">
+              Descuento: {{ product.discountPercentage }} %
+            </p>
+          </ion-card-content>
+        </ion-card>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <div class="pagination" *ngIf="!loading && !error && totalProducts > 0">
+    <ion-button
+      fill="outline"
+      (click)="previousPage()"
+      [disabled]="currentPage === 1">
+      Anterior
+    </ion-button>
+
+    <span>Página {{ currentPage }} de {{ totalPages }}</span>
+
+    <ion-button
+      fill="outline"
+      (click)="nextPage()"
+      [disabled]="currentPage === totalPages">
+      Siguiente
+    </ion-button>
+  </div>
+
+</ion-content>
